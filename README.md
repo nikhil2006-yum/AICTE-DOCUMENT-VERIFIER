@@ -1,5 +1,11 @@
 # AICTE Document Verifier
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Backend-FastAPI-009688-undefined?style=for-the-badge" alt="Backend-FastAPI-009688">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB-undefined?style=for-the-badge" alt="Language-Python-3776AB">
+  <img src="https://img.shields.io/badge/Status-Prototype-F0A202-undefined?style=for-the-badge" alt="Status-Prototype-F0A202">
+</p>
+
 **AI-Powered Application Validation, Document Authentication and Regulatory Compliance Verification**
 
 AICTE Document Verifier is a prototype backend designed to support the validation and management of documents submitted for technical education regulatory processes. The project aims to streamline document submission, review-status tracking, audit logging, and the generation of downloadable validation reports.
